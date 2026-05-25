@@ -1,0 +1,50 @@
+{
+  "name": "endpoint-flow-doc-generator",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --testPathPattern=test/"
+  },
+  "dependencies": {
+    "@babel/parser": "7.24.0",
+    "@babel/traverse": "7.24.0",
+    "dotenv": "^17.4.2",
+    "express": "4.18.2",
+    "ignore-walk": "6.0.4"
+  },
+  "devDependencies": {
+    "fast-check": "3.19.0",
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "supertest": "6.3.4"
+  },
+  "jest": {
+    "projects": [
+      {
+        "displayName": "node",
+        "testEnvironment": "node",
+        "testMatch": [
+          "**/test/unit/server.test.js",
+          "**/test/unit/fileWalker.test.js",
+          "**/test/unit/routeParser.test.js",
+          "**/test/unit/endpointScanner.test.js",
+          "**/test/unit/scanRoute.test.js",
+          "**/test/unit/importResolver.test.js",
+          "**/test/unit/callGraphBuilder.test.js",
+          "**/test/unit/analyzer.test.js",
+          "**/test/unit/fileNameSanitizer.test.js",
+          "**/test/unit/docGenerator.test.js",
+          "**/test/property/**/*.test.js"
+        ]
+      },
+      {
+        "displayName": "jsdom",
+        "testEnvironment": "jsdom",
+        "testMatch": [
+          "**/test/unit/frontend.test.js"
+        ]
+      }
+    ]
+  }
+}

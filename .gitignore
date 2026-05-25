@@ -1,0 +1,5 @@
+*.env
+*.kiro
+*.claude
+DIAGRAMAS
+node_modules
